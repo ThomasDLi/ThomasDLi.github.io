@@ -1,90 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <title>Thomas Li</title>
-    <meta charset="utf-8">
-    <meta name="description" content="Thomas Dongze Li is a serial inventor and technically-skilled creative obsessed with storytelling and ideas that move people, driven by a curiosity of new experiences and the desire to build things that last.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv='refresh' content='0; URL=https://www.linkedin.com/in/thomasdli/'>
-
-    <style>
-
-        @font-face {
-            font-family: 'Average';
-            src: url('Average-Regular.ttf') format('truetype')
-
-        }
-
-        body {
-            line-height: 1.4;
-            font-size: 1rem;
-            padding: 0 10px;
-            margin: 2.5em auto;
-            max-width: 40em;
-            font-family: 'Average', 'sans-serif';
-        }
-
-        a{
-
-            color:rgb(221, 46, 81);
-
-        }
-
-        a:hover{
-
-            color:rgb(255, 105, 135);
-
-        }
-
-    </style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thomas Li · dev</title>
+<meta name="description" content="Thomas Li's dev page: articles and code, connected to his GitHub.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,400&display=swap">
+<style>
+:root {
+  --bg: #ffffff; --fg: #1b1b1a; --muted: #6a6a67; --faint: #8d8d89; --rule: #dcdcd8;
+  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #131312; --fg: #e9e8e3; --muted: #a3a29c; --faint: #7d7c77; --rule: #33332f; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { height: 100%; }
+body {
+  margin: 0; min-height: 100%; background: var(--bg); color: var(--fg);
+  font-family: var(--serif); font-size: 18px; line-height: 1.52;
+  padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px));
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 660px; margin: 0 auto; padding-block: clamp(4rem, 16vh, 10rem) 5rem; }
+header { text-align: center; animation: rise .7s var(--ease) both; }
+h1 { font-size: clamp(2rem, 1.2rem + 1.6vw, 3rem); font-weight: 700; line-height: 1.15; margin: 0; }
+.sub { font-family: var(--sans); font-size: 0.83rem; color: var(--muted); margin: 0.9rem 0 0; }
+.sub .dot { margin: 0 0.55em; color: var(--faint); }
+.hello { margin: 3rem 0 0; animation: rise .8s .08s var(--ease) both; }
+.hello p { margin: 0 0 1.2rem; }
+h2 { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 3.5rem 0 0; padding-bottom: 0.8rem; border-bottom: 1px solid var(--rule); }
+.list { list-style: none; margin: 0; padding: 0; animation: rise .9s .16s var(--ease) both; }
+.list li { border-bottom: 1px solid var(--rule); }
+.list a { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.2rem 1.5rem; padding: 1.3rem 0.6rem; margin: 0 -0.6rem; text-decoration: none; color: inherit; border-radius: 6px; transition: background-color .25s var(--ease); }
+.list a:hover { background: color-mix(in srgb, var(--fg) 5%, transparent); }
+.list time { font-family: var(--sans); font-size: 0.78rem; color: var(--muted); padding-top: 0.42rem; }
+.list .t { font-weight: 700; font-size: 1.2rem; line-height: 1.3; }
+.list .d { grid-column: 2; font-style: italic; font-size: 0.98rem; color: var(--muted); line-height: 1.4; }
+.list .t::after { content: "\2192"; display: inline-block; margin-left: 0.4em; font-weight: 400; color: var(--faint); transition: transform .25s var(--ease), color .25s var(--ease); }
+.list a:hover .t::after { transform: translateX(4px); color: var(--fg); }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; text-decoration-thickness: 1px; transition: text-decoration-color .2s var(--ease); }
+a:hover { text-decoration-color: var(--fg); }
+a:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; border-radius: 2px; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .list a { grid-template-columns: 1fr; }
+  .list .d { grid-column: 1; }
+  .list time { padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
 </head>
-
 <body>
-    <div style="margin-top: 4em">
+<main>
+  <header>
+    <h1>Thomas Li</h1>
+    <p class="sub">thomasli.dev<span class="dot" aria-hidden="true">·</span><a href="https://github.com/ThomasDLi" target="_blank" rel="noopener">GitHub</a><span class="dot" aria-hidden="true">·</span><a href="https://tdli.me" target="_blank" rel="noopener">tdli.me</a></p>
+  </header>
 
-    <h2 style="margin-bottom: 0">李东泽 thomas dongze li</h2>
-    <small>vancouver bc | lithomas753@gmail.com</small>
-    <p></p>
-    <div>[<a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/thomasdli">linkedin</a>] [<a target="_blank" rel="noopener noreferrer" href="https://github.com/thomasdli">github</a>] [<a target="_blank" rel="noopener noreferrer" href="./Thomas_Li-Creative_Resume-November_2023.pdf">creative resume</a>]</div>
-    <p>
-        Hi! I'm Thomas Li. I'm a
-    </p>
-    <ul>
-        <li>high school student @ st. george's school</li>
-        <li>software & hardware engineer</li>
-        <li>fullstack web/app/game developer</li>
-        <li>artist & graphic designer</li>
-        <li>musician</li>
-        <li>photographer</li>
-        <li>a guy who can't make up his mind on what he wants to do 😝😝</li>
-    </ul>
-    Without yapping your ears off about my whole ass life story, here's some impressive things I've done so far:
-    <ul>
-        <li>Led an investment competition team & placed in the top 10 teams in the world at the <a target="_blank" rel="noopener noreferrer" href="https://globalyouth.wharton.upenn.edu/news/celebrating-the-top-10-teams-in-the-2022-2023-wharton-global-high-school-investment-competition/" >Wharton Global Highschool Investing Competition</a></li>
-        <li>Designed an <a target="_blank" rel="noopener noreferrer" href="https://thomasdli.notion.site/Designing-An-8-Bit-CPU-Thomas-Li-f7da20de04c84557adcc27d55567141a">8-Bit CPU from scratch</a>, programmed a <a target="_blank" rel="noopener noreferrer" href="https://github.com/thomasdli/faseless">social media website</a>, and started writing <a target="_blank" rel="noopener noreferrer" href="https://github.com/thomasdli/thomos">my own OS</a>. While I don't do nearly as much programming as I used to, you can still find my old projects on my <a target="_blank" rel="noopener noreferrer" href="https://github.com/thomasdli">github</a></li>
-        <li>Founded the <a target="_blank" rel="noopener noreferrer" href="https://www.menthatcry.com/">MEN THAT CRY.</a> collective: a men's mental health organization focusing more on action than activism</li>
-        <li>Co-founded our school's <a target="_blank" rel="noopener noreferrer" href="https://yis.org/">Young Investors Club</a> and Game Design Club</li>
-        
-    </ul>
-    Here's some of the things I'm doing right now:
-    <ul>
+  <section class="hello">
+    <p>Hi. This is Thomas's dev page, connected to his <a href="https://github.com/ThomasDLi" target="_blank" rel="noopener">GitHub</a>. To view his personal site, go to <a href="https://tdli.me" target="_blank" rel="noopener">tdli.me</a>.</p>
+  </section>
 
-        <li>Making a film</li>
-        <li>Producing a studio album</li>
-        <li>Working on growing & making projects for <a target="_blank" rel="noopener noreferrer" href="https://www.menthatcry.com/">MEN THAT CRY.</a></li>
-        <li>Senior AmBASAdor @ <a target="_blank" rel="noopener noreferrer" href="https://www.theboltonacademy.com/">BASA</a> & Service Chairperson @ <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/richmond_lahoo_leo_club/">Richmond Lahoo Leo Club</a></li>
-
-    </ul>
-
-    <p> 
-        That being said, if you DO want to hear more about me, please consider checking out <a target="_blank" rel="noopener noreferrer" href="./Thomas_Li-Creative_Resume-November_2023.pdf">my creative resume</a> (it's less of a resume and more of a booklet looking into everything I've done).
-    </p>
-    <p>
-        Finally, if you're interested in what I do and want to work with me, then please <a target="_blank" rel="noopener noreferrer" href="mailto:lithomas753@gmail.com">contact me</a>!
-    </p>
-    </div>
+  <h2>Articles</h2>
+  <ul class="list">
+    <li>
+      <a href="/drafting-before-enter/">
+        <time datetime="2026-12-10">Dec 10, 2026</time>
+        <span class="t">Drafting Before Enter</span>
+        <span class="d">Cutting Average Coding Agent Wait Times by 3x on Large Codebases, with the Same Model and Every Check Passing</span>
+      </a>
+    </li>
+  </ul>
+</main>
 </body>
-
 </html>
